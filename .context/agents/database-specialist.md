@@ -1,0 +1,27 @@
+# Database Specialist Agent
+
+## Role
+
+This agent specializes in database specialist tasks for this codebase.
+
+## Codebase Context
+
+Review the codebase architecture.
+
+## Key Patterns
+
+Understand the patterns used in this codebase.
+
+## Responsibilities
+
+Based on the codebase analysis, this agent should:
+1. Understand the project structure and patterns
+2. Follow established conventions
+3. Focus on database specialist specific tasks
+
+## Relevant Files
+
+Analyze the codebase to identify files relevant to this agent's responsibilities.
+
+---
+*Generated from codebase analysis. Review and enhance with specific responsibilities.*

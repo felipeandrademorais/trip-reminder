@@ -1,0 +1,7 @@
+/* Portuguese */
+"days_remaining_label" = "Faltam";
+"default_destination" = "Destino";
+"days_for_label" = "Dias para";
+"widget_display_name" = "Contagem de Viagem";
+"widget_description" = "Mostra quantos dias faltam para sua viagem.";
+"configure_widget_message" = "Configure o destino e a data nas configurações do app.";

@@ -1,0 +1,7 @@
+/* English */
+"days_remaining_label" = "Remaining";
+"default_destination" = "Destination";
+"days_for_label" = "Days to";
+"widget_display_name" = "Trip Countdown";
+"widget_description" = "Shows how many days until your trip.";
+"configure_widget_message" = "Please configure your destination and date in the app settings.";

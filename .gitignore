@@ -1,0 +1,11 @@
+# Xcode
+.DS_Store
+*.swp
+*.xcconfig
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.hmap
+*.ipa
+*.pkg
